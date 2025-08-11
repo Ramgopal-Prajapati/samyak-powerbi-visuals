@@ -1,0 +1,126 @@
+studentname,course,totalfees,paidfees,balancefees,durationofcourse_weeks,batchnumber,batchtime,trainername,trainerrating,coachingrating,studenttestmarks
+Om Deshmukh,Python Programming,16253,5207,11046,6,B48,08:30 AM - 10:30 AM,Meera Shukla,4.35,2.61,49
+Yash Mittal,Web Development,14907,13115,1792,10,B18,04:30 PM - 06:30 PM,Nitin Kaur,4.09,4.74,71
+Xavier Nair,Data Science,43174,23493,19681,24,B4,08:30 AM - 10:30 AM,Ramesh Bhatt,3.87,2.78,66
+Tara Nair,Python Programming,15973,14219,1754,4,B6,04:30 PM - 06:30 PM,Ojas Agarwal,4.86,3.93,80
+Palak Khan,C Programming,10334,2804,7530,4,B43,04:30 PM - 06:30 PM,Aaditya Agarwal,4.26,3.72,44
+Sahil Rao,Python Programming,18744,14285,4459,4,B48,02:00 PM - 04:00 PM,Lalit Agarwal,3.91,2.83,64
+Esha Bhatt,Machine Learning,47027,16764,30263,10,B54,06:00 PM - 08:00 PM,Nikhil Khan,4.64,3.96,38
+Bina Patel,Python Programming,16525,7075,9450,24,B56,08:30 AM - 10:30 AM,Bhavya Malhotra,2.95,4.43,64
+Pooja Singh,React JS,21392,8514,12878,4,B8,02:00 PM - 04:00 PM,Uday Agarwal,4.15,3.25,90
+Aaditya Mittal,Power BI,16721,8141,8580,12,B39,02:00 PM - 04:00 PM,Kabir Malhotra,4.57,4.24,79
+Dev Gupta,Machine Learning,44994,22983,22011,24,B30,06:00 PM - 08:00 PM,Nitin Bhardwaj,4.49,4.87,22
+Waseem Verma,React JS,20907,2201,18706,8,B20,04:30 PM - 06:30 PM,Arnav Gupta,4.45,2.63,64
+Ojas Kaur,Web Development,13329,10380,2949,6,B13,08:30 AM - 10:30 AM,Om Nair,3.55,4.62,82
+Gaurav Agarwal,Django,16766,12349,4417,10,B12,06:00 PM - 08:00 PM,Farhan Tiwari,4.54,2.73,48
+Zain Bhat,Machine Learning,46508,32442,14066,8,B31,06:00 PM - 08:00 PM,Vivek Gupta,3.83,3.6,43
+Dev Kapoor,C Programming,7934,6663,1271,10,B32,08:30 AM - 10:30 AM,Lalit Gupta,4.69,2.68,49
+Qasim Khan,SQL & Databases,15831,11003,4828,6,B28,08:30 AM - 10:30 AM,Qasim Shukla,3.76,4.54,31
+Ekta Rao,React JS,19730,7674,12056,4,B55,10:00 AM - 12:00 PM,Kabir Mittal,4.81,3.65,35
+Pooja Bhardwaj,Data Science,43082,40470,2612,8,B33,02:00 PM - 04:00 PM,Diksha Rastogi,4.81,3.45,39
+Farhan Chopra,Data Science,43114,41769,1345,8,B56,08:30 AM - 10:30 AM,Pooja Agarwal,4.55,3.23,67
+Bina Patel,Machine Learning,48351,22765,25586,16,B51,10:00 AM - 12:00 PM,Kritika Mittal,4.94,4.78,83
+Sahil Saxena,Machine Learning,48973,40243,8730,6,B41,10:00 AM - 12:00 PM,Umesh Saxena,4.54,2.53,88
+Hina Nair,Django,15147,9483,5664,24,B41,02:00 PM - 04:00 PM,Charu Chopra,3.02,4.21,89
+Pooja Rao,Python Programming,17261,6011,11250,4,B55,04:30 PM - 06:30 PM,Rita Tiwari,3.79,3.41,95
+Gaurav Nair,C++ Programming,10814,10282,532,4,B47,06:00 PM - 08:00 PM,Uday Chopra,3.49,3.14,39
+Ramesh Rastogi,C Programming,7549,1374,6175,4,B6,04:30 PM - 06:30 PM,Gaurav Gandhi,3.2,4.26,59
+Vandana Rao,Python Programming,15486,13672,1814,12,B43,04:30 PM - 06:30 PM,Vandana Jain,3.46,3.03,37
+Waseem Kapoor,Power BI,17687,3678,14009,10,B48,04:30 PM - 06:30 PM,Zain Shukla,4.19,3.83,44
+Yash Rao,Django,14209,4442,9767,6,B17,10:00 AM - 12:00 PM,Lakshay Gupta,2.89,4.77,93
+Pooja Rao,Django,17956,9481,8475,6,B4,04:30 PM - 06:30 PM,Meera Tiwari,4.86,3.27,68
+Pooja Khan,Django,14046,9875,4171,24,B48,06:00 PM - 08:00 PM,Mona Nair,3.97,3.27,80
+Mona Rao,SQL & Databases,15672,15452,220,10,B50,02:00 PM - 04:00 PM,Gita Singh,3.43,4.57,37
+Waseem Bhat,C Programming,10674,6978,3696,4,B2,02:00 PM - 04:00 PM,Kritika Agarwal,3.65,3.43,22
+Wasim Khan,Web Development,15824,5016,10808,16,B41,08:30 AM - 10:30 AM,Diksha Chopra,3.55,2.97,83
+Xavier Rastogi,C++ Programming,11184,9182,2002,16,B28,08:30 AM - 10:30 AM,Uday Malhotra,4.29,4.87,67
+Chintu Saxena,Web Development,17701,3963,13738,8,B26,02:00 PM - 04:00 PM,Harsh Chopra,3.32,3.74,66
+Jatin Verma,Django,16828,13854,2974,12,B9,06:00 PM - 08:00 PM,Dev Bhardwaj,3.01,4.1,95
+Lakshay Patel,Data Science,43957,17752,26205,12,B3,08:30 AM - 10:30 AM,Farhan Bhatt,3.11,2.63,69
+Nikhil Agarwal,Machine Learning,45308,37702,7606,12,B47,02:00 PM - 04:00 PM,Tara Mehta,4.95,3.48,63
+Jatin Rao,Data Science,40630,26093,14537,10,B33,08:30 AM - 10:30 AM,Vandana Malhotra,3.86,3.81,99
+Yash Bhardwaj,React JS,18210,15287,2923,6,B3,06:00 PM - 08:00 PM,Sonal Kapoor,3.88,3.7,91
+Zara Gandhi,Power BI,17357,3639,13718,16,B35,04:30 PM - 06:30 PM,Indira Kapoor,3.43,2.65,31
+Pooja Verma,Machine Learning,48383,37004,11379,24,B60,08:30 AM - 10:30 AM,Vandana Mittal,2.99,4.17,43
+Ishan Mehta,Django,15032,1595,13437,10,B16,04:30 PM - 06:30 PM,Ojas Patel,4.35,2.7,92
+Hina Chopra,C++ Programming,13140,3704,9436,12,B10,10:00 AM - 12:00 PM,Ramesh Khan,3.79,4.79,68
+Yamini Agarwal,SQL & Databases,15417,3386,12031,24,B23,08:30 AM - 10:30 AM,Aaditya Saxena,3.91,3.22,93
+Uday Verma,Java Programming,21626,6773,14853,6,B43,06:00 PM - 08:00 PM,Palak Tiwari,4.39,2.98,54
+Yamini Malhotra,Java Programming,23939,3245,20694,4,B13,06:00 PM - 08:00 PM,Nitin Rao,3.72,2.88,62
+Ojas Chopra,Java Programming,21013,11543,9470,16,B44,02:00 PM - 04:00 PM,Farhan Jain,3.98,3.22,84
+Sonal Malhotra,React JS,18468,3625,14843,4,B34,10:00 AM - 12:00 PM,Esha Malhotra,3.42,3.86,24
+Lalit Rastogi,Django,13128,12672,456,12,B10,04:30 PM - 06:30 PM,Umesh Agarwal,3.14,4.28,39
+Vivek Chopra,Django,15954,3125,12829,4,B20,04:30 PM - 06:30 PM,Kabir Patel,3.89,4.04,78
+Gaurav Patel,Power BI,15055,14361,694,8,B54,06:00 PM - 08:00 PM,Ekta Reddy,3.36,2.89,74
+Zara Chopra,Web Development,16678,16538,140,10,B38,04:30 PM - 06:30 PM,Zara Rao,3.45,4.8,30
+Hina Bhardwaj,AWS Cloud,30160,12471,17689,8,B30,10:00 AM - 12:00 PM,Lakshay Agarwal,4.55,3.94,88
+Lalit Rao,Django,14614,7479,7135,8,B43,04:30 PM - 06:30 PM,Uday Sharma,4.7,4.88,82
+Ishan Rao,React JS,21600,11985,9615,10,B27,04:30 PM - 06:30 PM,Charu Nair,4.42,4.22,98
+Om Agarwal,Data Science,40140,32367,7773,24,B14,08:30 AM - 10:30 AM,Vivek Kapoor,3.61,4.88,61
+Lakshay Shukla,AWS Cloud,29763,22555,7208,10,B41,02:00 PM - 04:00 PM,Rita Agarwal,4.34,3.09,31
+Tanvi Deshmukh,Python Programming,15748,8332,7416,6,B38,10:00 AM - 12:00 PM,Tara Patel,3.57,3.57,37
+Palak Kapoor,SQL & Databases,11690,3779,7911,12,B39,06:00 PM - 08:00 PM,Yash Agarwal,3.9,3.54,71
+Faiz Kaur,C++ Programming,13404,8772,4632,8,B6,02:00 PM - 04:00 PM,Rita Gandhi,2.86,4.52,54
+Harsh Agarwal,Power BI,19723,13111,6612,10,B30,06:00 PM - 08:00 PM,Gita Shukla,4.5,3.28,31
+Jatin Nair,Python Programming,17022,4776,12246,12,B51,02:00 PM - 04:00 PM,Vivek Gandhi,3.09,4.55,29
+Lakshay Verma,Python Programming,17563,12227,5336,6,B16,02:00 PM - 04:00 PM,Palak Rao,4.98,2.58,71
+Chintu Gupta,AWS Cloud,33506,10885,22621,10,B7,10:00 AM - 12:00 PM,Dev Bhardwaj,2.99,3.46,73
+Mona Kaur,C++ Programming,11041,7371,3670,24,B35,08:30 AM - 10:30 AM,Palak Kapoor,2.86,4.25,92
+Kritika Patel,Java Programming,20542,17522,3020,24,B57,04:30 PM - 06:30 PM,Uday Chopra,3.29,3.97,42
+Yamini Mittal,AWS Cloud,31412,6741,24671,16,B1,06:00 PM - 08:00 PM,Indira Chopra,4.07,4.4,48
+Kabir Nair,Web Development,13273,4850,8423,8,B17,08:30 AM - 10:30 AM,Esha Reddy,3.26,4.1,30
+Ekta Tiwari,Web Development,15526,12519,3007,10,B32,02:00 PM - 04:00 PM,Yamini Rao,4.89,3.62,41
+Nitin Khan,Machine Learning,45033,6232,38801,4,B44,04:30 PM - 06:30 PM,Uday Tiwari,3.69,4.05,71
+Charu Chopra,Django,14946,2157,12789,10,B59,02:00 PM - 04:00 PM,Vandana Bhardwaj,3.8,4.8,45
+Rita Rao,C Programming,11137,5092,6045,4,B44,08:30 AM - 10:30 AM,Sahil Shukla,3.28,3.26,86
+Nikhil Chopra,Java Programming,19838,2114,17724,16,B54,02:00 PM - 04:00 PM,Ramesh Patel,3.46,2.92,91
+Lalit Mittal,Web Development,16856,3626,13230,8,B47,06:00 PM - 08:00 PM,Sahil Nair,4.2,2.51,55
+Nitin Saxena,Data Science,43720,34452,9268,10,B51,08:30 AM - 10:30 AM,Xavier Shukla,3.29,4.96,47
+Umesh Shukla,Java Programming,23133,5831,17302,8,B46,08:30 AM - 10:30 AM,Tara Agarwal,4.94,3.39,72
+Sahil Jain,Python Programming,18490,10108,8382,6,B45,04:30 PM - 06:30 PM,Qasim Kaur,3.2,3.5,78
+Rita Bhardwaj,React JS,20917,17150,3767,16,B57,10:00 AM - 12:00 PM,Chintu Jain,3.86,4.16,69
+Jiya Bhardwaj,C++ Programming,9447,1043,8404,6,B33,04:30 PM - 06:30 PM,Uday Deshmukh,3.53,4.42,96
+Ekta Bhat,SQL & Databases,13976,10402,3574,4,B7,10:00 AM - 12:00 PM,Gaurav Saxena,3.86,3.77,42
+Sonal Verma,Data Science,40051,7737,32314,16,B39,06:00 PM - 08:00 PM,Uday Bhat,4.28,4.73,88
+Sahil Bhatt,React JS,17104,9757,7347,4,B25,10:00 AM - 12:00 PM,Arnav Khan,4.69,3.61,48
+Om Bhat,AWS Cloud,32012,24956,7056,12,B48,06:00 PM - 08:00 PM,Uday Sharma,3.98,2.73,48
+Nitin Malhotra,Django,15712,6673,9039,6,B49,06:00 PM - 08:00 PM,Esha Rao,3.03,3.84,75
+Pooja Bhardwaj,Web Development,14259,1730,12529,16,B22,08:30 AM - 10:30 AM,Indira Shukla,4.55,4.62,57
+Om Patel,Power BI,18056,17363,693,4,B36,06:00 PM - 08:00 PM,Jatin Nair,2.95,2.98,82
+Chintu Reddy,Java Programming,21504,15571,5933,6,B37,06:00 PM - 08:00 PM,Lakshay Rao,2.88,3.15,89
+Ekta Kaur,Data Science,41996,19034,22962,24,B38,02:00 PM - 04:00 PM,Xavier Nair,4.0,2.93,68
+Xavier Verma,SQL & Databases,11637,6574,5063,10,B59,10:00 AM - 12:00 PM,Esha Singh,4.83,3.79,71
+Meera Verma,SQL & Databases,11152,9932,1220,16,B43,02:00 PM - 04:00 PM,Ojas Bhardwaj,4.78,3.85,20
+Yash Malhotra,SQL & Databases,14534,8282,6252,8,B56,08:30 AM - 10:30 AM,Harsh Deshmukh,3.41,4.2,46
+Arnav Gupta,C++ Programming,12952,3378,9574,12,B36,04:30 PM - 06:30 PM,Quincy Deshmukh,4.21,3.6,45
+Quincy Rastogi,C++ Programming,11342,3122,8220,24,B39,06:00 PM - 08:00 PM,Vandana Deshmukh,3.98,4.48,52
+Sonal Nair,React JS,21613,11568,10045,6,B49,02:00 PM - 04:00 PM,Ojas Malhotra,3.25,3.12,99
+Wasim Patel,Web Development,13982,12977,1005,16,B43,04:30 PM - 06:30 PM,Rita Mehta,3.39,4.9,63
+Xavier Jain,C Programming,10472,3031,7441,16,B49,02:00 PM - 04:00 PM,Jiya Khan,3.59,3.89,52
+Wasim Shukla,React JS,17993,7484,10509,16,B39,10:00 AM - 12:00 PM,Rita Bhatt,3.32,3.13,30
+Nitin Jain,React JS,17843,3318,14525,10,B36,08:30 AM - 10:30 AM,Indira Rastogi,3.3,2.72,59
+Xavier Agarwal,Power BI,16275,6074,10201,4,B34,10:00 AM - 12:00 PM,Ekta Mittal,3.44,4.09,99
+Chintu Kapoor,AWS Cloud,33030,8885,24145,4,B10,08:30 AM - 10:30 AM,Yash Bhat,3.01,4.17,46
+Ekta Chopra,SQL & Databases,13556,12777,779,6,B41,08:30 AM - 10:30 AM,Ekta Kaur,3.08,3.08,91
+Zara Kaur,Django,16593,12608,3985,4,B45,04:30 PM - 06:30 PM,Sahil Bhardwaj,4.48,2.89,56
+Uday Agarwal,SQL & Databases,13638,2719,10919,12,B43,08:30 AM - 10:30 AM,Tanvi Chopra,3.31,3.46,44
+Harsh Malhotra,Machine Learning,48669,32257,16412,6,B36,06:00 PM - 08:00 PM,Xavier Agarwal,3.1,4.73,20
+Tara Nair,Machine Learning,46579,5567,41012,24,B45,02:00 PM - 04:00 PM,Faiz Saxena,4.24,4.01,21
+Om Saxena,SQL & Databases,14133,2101,12032,12,B3,02:00 PM - 04:00 PM,Faiz Mehta,3.51,4.81,31
+Hina Malhotra,React JS,20469,8775,11694,6,B21,02:00 PM - 04:00 PM,Quincy Shukla,4.26,2.61,41
+Dev Mittal,Machine Learning,46222,6830,39392,16,B1,08:30 AM - 10:30 AM,Sahil Tiwari,3.55,3.48,37
+Faiz Gandhi,React JS,21265,20511,754,12,B56,10:00 AM - 12:00 PM,Chintu Gupta,4.51,2.77,43
+Bhavya Saxena,Java Programming,21186,13665,7521,12,B15,06:00 PM - 08:00 PM,Esha Jain,4.87,3.93,88
+Harsh Kaur,AWS Cloud,29315,16668,12647,10,B30,08:30 AM - 10:30 AM,Arnav Reddy,4.23,4.28,40
+Tanvi Gandhi,Web Development,13747,2787,10960,10,B41,02:00 PM - 04:00 PM,Tara Mittal,2.97,4.0,51
+Jatin Kapoor,Java Programming,23567,19751,3816,6,B4,10:00 AM - 12:00 PM,Vivek Verma,3.26,3.02,27
+Gaurav Verma,AWS Cloud,33333,32948,385,10,B47,06:00 PM - 08:00 PM,Diksha Kaur,4.01,4.42,34
+Ramesh Reddy,Django,16244,12214,4030,12,B2,10:00 AM - 12:00 PM,Indira Bhardwaj,4.45,4.26,60
+Tanvi Chopra,Power BI,18390,3275,15115,6,B24,04:30 PM - 06:30 PM,Gita Patel,2.85,4.4,46
+Uday Rao,Machine Learning,46347,16174,30173,8,B50,04:30 PM - 06:30 PM,Lakshay Kaur,4.28,3.83,79
+Kritika Patel,Web Development,16836,3157,13679,8,B44,04:30 PM - 06:30 PM,Yash Rao,4.53,3.59,63
+Indira Bhat,Machine Learning,45417,31626,13791,4,B48,06:00 PM - 08:00 PM,Indira Mittal,4.97,3.51,36
+Sahil Chopra,Django,17496,16990,506,4,B46,06:00 PM - 08:00 PM,Om Reddy,3.8,3.56,77
+Yamini Rao,Machine Learning,45522,21955,23567,4,B37,04:30 PM - 06:30 PM,Rita Nair,3.58,4.94,57
+Sahil Jain,Python Programming,18895,14633,4262,16,B51,06:00 PM - 08:00 PM,Rita Tiwari,4.49,3.09,76
+Umesh Kaur,Data Science,40727,25249,15478,24,B23,08:30 AM - 10:30 AM,Indira Kaur,4.5,3.8,43

@@ -1,0 +1,111 @@
+counselername,counseleerid,course,studentdetails_count,feesstructure,coursesdetails,leads,enrollment
+Ojas Sharma,C4001,AWS Cloud,11,30000,AWS Cloud - Advanced,148,1
+Lakshay Reddy,C4002,Power BI,8,16000,Power BI - Advanced,135,7
+Bina Rao,C4003,Django,9,14000,Django - Advanced,77,8
+Tara Agarwal,C4004,SQL & Databases,69,12000,SQL & Databases - Intermediate,51,26
+Zain Kapoor,C4005,Java Programming,65,20000,Java Programming - Intermediate,171,23
+Bhavya Kaur,C4006,AWS Cloud,66,30000,AWS Cloud - Beginner,147,63
+Nitin Malhotra,C4007,AWS Cloud,59,30000,AWS Cloud - Intermediate,163,34
+Nikhil Tiwari,C4008,React JS,72,18000,React JS - Advanced,160,7
+Harsh Rao,C4009,Django,59,14000,Django - Beginner,61,9
+Vivek Malhotra,C4010,Power BI,55,16000,Power BI - Intermediate,81,55
+Esha Kaur,C4011,Machine Learning,52,45000,Machine Learning - Intermediate,73,41
+Kabir Kapoor,C4012,SQL & Databases,76,12000,SQL & Databases - Beginner,103,30
+Hina Patel,C4013,Machine Learning,3,45000,Machine Learning - Beginner,79,3
+Farhan Gupta,C4014,React JS,54,18000,React JS - Advanced,9,3
+Kabir Kapoor,C4015,Data Science,3,40000,Data Science - Intermediate,71,1
+Pooja Tiwari,C4016,Python Programming,62,15000,Python Programming - Beginner,14,13
+Faiz Reddy,C4017,Java Programming,38,20000,Java Programming - Beginner,104,23
+Quincy Malhotra,C4018,Web Development,50,14000,Web Development - Advanced,35,15
+Hina Verma,C4019,AWS Cloud,64,30000,AWS Cloud - Beginner,133,32
+Farhan Bhatt,C4020,Web Development,30,14000,Web Development - Advanced,31,24
+Uday Reddy,C4021,Java Programming,49,20000,Java Programming - Advanced,190,15
+Bina Rao,C4022,Data Science,13,40000,Data Science - Beginner,54,4
+Chintu Agarwal,C4023,Power BI,75,16000,Power BI - Beginner,125,68
+Xavier Bhat,C4024,Web Development,40,14000,Web Development - Advanced,108,30
+Ramesh Nair,C4025,Power BI,18,16000,Power BI - Intermediate,121,11
+Tara Shukla,C4026,SQL & Databases,77,12000,SQL & Databases - Beginner,189,6
+Sonal Rastogi,C4027,SQL & Databases,30,12000,SQL & Databases - Intermediate,141,12
+Tara Kaur,C4028,AWS Cloud,46,30000,AWS Cloud - Advanced,31,15
+Chintu Chopra,C4029,Python Programming,50,15000,Python Programming - Intermediate,77,5
+Waseem Nair,C4030,Power BI,26,16000,Power BI - Beginner,112,20
+Uday Bhatt,C4031,SQL & Databases,52,12000,SQL & Databases - Beginner,70,5
+Yash Mehta,C4032,C Programming,52,8000,C Programming - Intermediate,183,27
+Gaurav Bhardwaj,C4033,Data Science,33,40000,Data Science - Advanced,16,11
+Arnav Sharma,C4034,AWS Cloud,70,30000,AWS Cloud - Advanced,83,58
+Sonal Shukla,C4035,Python Programming,23,15000,Python Programming - Advanced,113,20
+Ishan Shukla,C4036,React JS,25,18000,React JS - Advanced,78,10
+Kritika Agarwal,C4037,Web Development,20,14000,Web Development - Beginner,132,20
+Waseem Patel,C4038,Java Programming,52,20000,Java Programming - Intermediate,115,30
+Vivek Patel,C4039,Power BI,22,16000,Power BI - Advanced,151,10
+Sahil Rao,C4040,Web Development,53,14000,Web Development - Intermediate,46,25
+Yamini Bhardwaj,C4041,Java Programming,28,20000,Java Programming - Beginner,5,4
+Pooja Sharma,C4042,SQL & Databases,29,12000,SQL & Databases - Beginner,118,6
+Qasim Bhat,C4043,Data Science,6,40000,Data Science - Intermediate,158,3
+Meera Kapoor,C4044,Data Science,11,40000,Data Science - Intermediate,43,9
+Hina Shukla,C4045,AWS Cloud,67,30000,AWS Cloud - Intermediate,197,58
+Ramesh Mehta,C4046,Web Development,28,14000,Web Development - Advanced,52,6
+Zara Kapoor,C4047,Power BI,63,16000,Power BI - Intermediate,33,27
+Nitin Sharma,C4048,Machine Learning,36,45000,Machine Learning - Advanced,173,12
+Arnav Jain,C4049,React JS,18,18000,React JS - Beginner,74,8
+Palak Sharma,C4050,C Programming,31,8000,C Programming - Intermediate,149,29
+Faiz Shukla,C4051,C Programming,17,8000,C Programming - Intermediate,177,12
+Ramesh Rao,C4052,AWS Cloud,49,30000,AWS Cloud - Advanced,108,47
+Meera Kapoor,C4053,Web Development,12,14000,Web Development - Advanced,15,0
+Vandana Rastogi,C4054,Machine Learning,60,45000,Machine Learning - Intermediate,155,60
+Quincy Khan,C4055,Java Programming,5,20000,Java Programming - Beginner,64,4
+Nikhil Chopra,C4056,Power BI,50,16000,Power BI - Advanced,94,8
+Jatin Chopra,C4057,Java Programming,22,20000,Java Programming - Intermediate,43,16
+Farhan Rastogi,C4058,Django,59,14000,Django - Beginner,22,10
+Tanvi Singh,C4059,React JS,18,18000,React JS - Intermediate,29,10
+Charu Patel,C4060,C Programming,35,8000,C Programming - Advanced,92,27
+Sahil Bhatt,C4061,Power BI,78,16000,Power BI - Intermediate,132,40
+Bina Bhatt,C4062,Data Science,40,40000,Data Science - Advanced,125,9
+Jatin Tiwari,C4063,SQL & Databases,56,12000,SQL & Databases - Beginner,48,9
+Dev Nair,C4064,Data Science,4,40000,Data Science - Intermediate,66,1
+Tanvi Nair,C4065,React JS,14,18000,React JS - Intermediate,10,7
+Wasim Bhat,C4066,C++ Programming,62,10000,C++ Programming - Intermediate,126,7
+Umesh Tiwari,C4067,Data Science,15,40000,Data Science - Intermediate,23,6
+Sahil Jain,C4068,Data Science,65,40000,Data Science - Intermediate,144,27
+Lakshay Shukla,C4069,C++ Programming,73,10000,C++ Programming - Beginner,106,9
+Palak Saxena,C4070,C Programming,12,8000,C Programming - Intermediate,6,2
+Ramesh Malhotra,C4071,Web Development,50,14000,Web Development - Intermediate,151,6
+Uday Patel,C4072,Python Programming,10,15000,Python Programming - Intermediate,181,10
+Ekta Nair,C4073,SQL & Databases,34,12000,SQL & Databases - Advanced,168,0
+Vandana Chopra,C4074,SQL & Databases,79,12000,SQL & Databases - Intermediate,83,72
+Ishan Rao,C4075,Python Programming,36,15000,Python Programming - Intermediate,14,11
+Esha Gupta,C4076,Java Programming,48,20000,Java Programming - Beginner,102,16
+Lalit Nair,C4077,React JS,11,18000,React JS - Beginner,53,2
+Yamini Saxena,C4078,React JS,36,18000,React JS - Advanced,192,9
+Hina Mittal,C4079,C Programming,55,8000,C Programming - Advanced,79,43
+Meera Patel,C4080,Django,12,14000,Django - Intermediate,131,3
+Farhan Nair,C4081,React JS,60,18000,React JS - Intermediate,144,38
+Bina Agarwal,C4082,React JS,47,18000,React JS - Advanced,47,27
+Om Agarwal,C4083,Web Development,5,14000,Web Development - Advanced,87,3
+Ramesh Nair,C4084,SQL & Databases,19,12000,SQL & Databases - Intermediate,134,16
+Faiz Mittal,C4085,C Programming,55,8000,C Programming - Beginner,122,19
+Jiya Patel,C4086,SQL & Databases,38,12000,SQL & Databases - Beginner,133,27
+Sahil Verma,C4087,Python Programming,70,15000,Python Programming - Beginner,11,8
+Gaurav Singh,C4088,React JS,52,18000,React JS - Beginner,118,42
+Umesh Verma,C4089,Power BI,45,16000,Power BI - Intermediate,149,5
+Yash Singh,C4090,Python Programming,14,15000,Python Programming - Advanced,169,7
+Lalit Khan,C4091,Data Science,50,40000,Data Science - Beginner,21,13
+Tanvi Mittal,C4092,Django,75,14000,Django - Advanced,116,57
+Nikhil Khan,C4093,Power BI,43,16000,Power BI - Beginner,54,11
+Faiz Gandhi,C4094,Java Programming,33,20000,Java Programming - Advanced,27,13
+Indira Shukla,C4095,Python Programming,50,15000,Python Programming - Beginner,3,1
+Pooja Mehta,C4096,C Programming,51,8000,C Programming - Advanced,190,38
+Umesh Mehta,C4097,Power BI,79,16000,Power BI - Advanced,92,50
+Tara Agarwal,C4098,Data Science,17,40000,Data Science - Beginner,48,3
+Bhavya Bhat,C4099,Machine Learning,3,45000,Machine Learning - Beginner,123,1
+Pooja Nair,C4100,React JS,80,18000,React JS - Advanced,48,5
+Tara Saxena,C4101,C Programming,18,8000,C Programming - Intermediate,108,0
+Hina Jain,C4102,Data Science,56,40000,Data Science - Intermediate,120,1
+Chintu Verma,C4103,Machine Learning,25,45000,Machine Learning - Intermediate,145,12
+Dev Reddy,C4104,Python Programming,13,15000,Python Programming - Advanced,182,6
+Arnav Tiwari,C4105,C Programming,74,8000,C Programming - Advanced,187,70
+Sahil Chopra,C4106,C Programming,51,8000,C Programming - Intermediate,131,37
+Umesh Sharma,C4107,SQL & Databases,62,12000,SQL & Databases - Beginner,182,3
+Harsh Shukla,C4108,React JS,73,18000,React JS - Intermediate,141,8
+Rita Bhatt,C4109,SQL & Databases,53,12000,SQL & Databases - Intermediate,29,15
+Nikhil Kaur,C4110,Django,57,14000,Django - Advanced,111,1
